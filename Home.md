@@ -8,6 +8,17 @@ docker run -it --rm -v $(pwd)/mzxml-analyser-test/src/test/resources:/data chamb
 ```
 
 ## isotope patterns
+
+### methods
+#### How to calculate isotope patterns in mass spectra
+
+https://www.youtube.com/watch?v=qPy4IeSJVjM
+
+https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl
+
+### Tools
+
+#### Dinosaur
 Feature finding algorithm for detection of isotope patterns in HPLC mass spectrometry data.
 https://github.com/fickludd/dinosaur
 
