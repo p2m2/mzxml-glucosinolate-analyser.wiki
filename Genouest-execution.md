@@ -13,7 +13,8 @@ sbt assembly
 ```
 
 ## Run interactive mode
-```bah
+```bash
+srun --cpus-per-task=8 --mem=8G --pty bash
 conda activate myenv
 cd mzxml-glucosinolate-analyser
 java -cp ./assembly/pack.jar fr.inrae.metabolomics.p2m2.MainDetection /groups/arch_igepp/metabolomics/MassSpectrometerOutputFile/brassimet/202111/Feuilles/MzXML\ Neg/Brassinet\ F\ 33\ A\ 1500\ uL\ 0.14\ ug\ Api\ Neg_01_7781.mzXML
@@ -34,3 +35,4 @@ conda activate /home/genouest/inra_umr1349/ofilangi/sbt_env
 java -cp ./assembly/pack.jar fr.inrae.metabolomics.p2m2.MainDetection /groups/arch_igepp/metabolomics/MassSpectrometerOutputFile/brassimet/202111/Feuilles/MzXML\ Neg/*.mzXML
 ```
 
+``sbatch script.sh
