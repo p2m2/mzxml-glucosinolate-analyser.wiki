@@ -1,6 +1,6 @@
 Welcome to the mzxml-glucosinolate-analyser wiki!
 
-[Genouest]
+[Genouest](./genouest.md)
 
 # notes
 
