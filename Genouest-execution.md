@@ -29,10 +29,11 @@ java -cp ./assembly/pack.jar fr.inrae.metabolomics.p2m2.MainDetection /groups/ar
 #SBATCH --output=out.txt
 #SBATCH --ntasks=1
 
+# this script "script.sh" is localized in the mzxml-glucosinolate-analyser directory
 . /local/env/envconda.sh
 export PATH=$HOME/bin:$PATH
 conda activate /home/genouest/inra_umr1349/ofilangi/sbt_env
 java -cp ./assembly/pack.jar fr.inrae.metabolomics.p2m2.MainDetection /groups/arch_igepp/metabolomics/MassSpectrometerOutputFile/brassimet/202111/Feuilles/MzXML\ Neg/*.mzXML
 ```
 
-``sbatch script.sh
+`sbatch script.sh`
