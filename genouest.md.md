@@ -37,3 +37,9 @@ java -cp ./assembly/pack.jar fr.inrae.metabolomics.p2m2.MainDetection /groups/ar
 ```
 
 `sbatch script.sh`
+
+## help
+
+```bash
+java -cp ./assembly/pack.jar fr.inrae.metabolomics.p2m2.MainDetection --help
+```
